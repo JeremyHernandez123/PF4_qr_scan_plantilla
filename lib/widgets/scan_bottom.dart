@@ -22,6 +22,8 @@ class ScanButton extends StatelessWidget {
         
         final scanListProvider = Provider.of<ScanListProvider>(context, listen: false);
         scanListProvider.nouScan(barCodeScanRes);
+        String barCideScanRes1 = 'http://www.google.com';
+        scanListProvider.nouScan(barCideScanRes1);
       },
     );
   }
