@@ -28,6 +28,7 @@ class ScanListProvider extends ChangeNotifier{
   carregarScansPerTipus(String tipus) async {
     final scans = await DbProvider.db.getScanPerTipus(tipus); 
     this.scans = [...scans];
+    this.tipusSeleccionat = tipus;
     notifyListeners(); 
   }
 

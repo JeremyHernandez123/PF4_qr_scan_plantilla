@@ -13,9 +13,8 @@ class DbProvider {
   DbProvider._(); 
 
   Future<Database> get database async {
-    if(_database != null) _database = await initDB();
+    if (_database == null) _database = await initDB();
 
-    _database = await initDB();
     return _database!;
   }
 
@@ -36,7 +35,7 @@ class DbProvider {
         CREATE TABLE Scans(
           id INTEGER PRIMARY KEY,
           tipus TEXT,
-          valor TEXT,
+          valor TEXT
           )
         '''); 
       }
@@ -122,5 +121,3 @@ class DbProvider {
     return res; 
   }
 }
-
-
